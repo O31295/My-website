@@ -1,0 +1,66 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: #d1a5ebe7;
+}
+
+nav img{
+     height: 55px;
+    width:75px;
+    margin-top: 8px;
+    margin-left: -0.1px;
+}
+
+.navlinks li{
+    display: inline-flex;
+    padding: 35px;
+    margin-left: 7%;
+}
+
+nav a{
+   list-style: none;
+   text-decoration: none;
+   color:rgb(64, 64, 204);
+   padding-bottom: 8px;
+}
+
+.header{
+    background-image: url(header.jpg);
+    background-size:cover;
+    min-height: 99vh;
+    background-position: center;
+    position: relative;
+ }
+
+  .welcome p{
+    color: white;
+    font-size:x-large;
+    text-align: center;
+    padding:3%;
+ }
+
+  footer{
+    color: #eed2d2;
+    text-align: center;
+    font-size: larger;
+    padding: 7%;
+    font-weight:bold;
+    }
+
+      h2{
+        text-align: center;
+        padding-top: 4%;
+        padding-bottom: 3%;
+    }
+
+      form{
+        justify-self: center;
+        padding-bottom: 10%;
+    }
+
+     input{ 
+        text-align: center;
+    }
